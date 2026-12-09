@@ -3,18 +3,95 @@ title: "Optimiser sa visibilité"
 module: "Module 4 - Diffuser et promouvoir son podcast"
 moduleOrder: 4
 order: 2
-description: "Titres, descriptions, vignettes, mots-clés et timing : les réglages qui aident un podcast à être trouvé, puis écouté."
+description: "Nom, description, titres d'épisode, notes d'épisode, vignette, catégories, transcription et calendrier de sortie : les réglages qui aident un podcast à être trouvé, puis écouté."
+sources:
+  - title: "Déployer une stratégie de diffusion, optimiser sa visibilité"
+    author: "Alexandre Allain, support de cours, MyDigitalSchool, 2026"
+  - title: "A Podcaster's Guide to RSS"
+    author: "Apple"
+    url: "https://help.apple.com/itc/podcasts_connect/en.lproj/itcb54353390.html"
+  - title: "Show cover template (dimensions de la vignette)"
+    author: "Apple"
+    url: "https://podcasters.apple.com/support/5514-show-cover-template"
+  - title: "Best practices for episode numbering"
+    author: "Apple"
+    url: "https://podcasters.apple.com/864-best-practices-for-episode-numbering"
+  - title: "Episode chapters"
+    author: "Spotify for Creators"
+    url: "https://support.spotify.com/fr/creators/article/episode-chapters/"
+  - title: "Guide de survie aux fêtes de famille (épisode commun de Camille, Les Couilles sur la table et Kiffe ta race)"
+    author: "Binge Audio, décembre 2019"
+    url: "https://podcasts.apple.com/fr/podcast/guide-de-survie-aux-f%C3%AAtes-de-famille/id1478420290?i=1000460034302"
+  - title: "Apple introduces transcripts for Apple Podcasts"
+    author: "Apple Newsroom, mars 2024"
+    url: "https://www.apple.com/newsroom/2024/03/apple-introduces-transcripts-for-apple-podcasts/"
+  - title: "Créer son podcast"
+    author: "Pénélope Boeuf, Éditions First, 2021"
 ---
+
+import Figure from '@components/Figure.astro';
+import notesEpisode from '@assets/notes-episode-azerty.png';
+import mosaiqueVignettes from '@assets/vignettes-mosaique.jpg';
+import collabBinge from '@assets/collab-binge-crossover.jpg';
 
 *Sur une plateforme d'écoute, un podcast se résume à une vignette, un titre et
 deux lignes de description. C'est là que se joue le premier clic.*
 
-## Titre, sous-titre et description
+## Comment un auditeur trouve un podcast
 
-- Un **titre** court et mémorable, et un **sous-titre** qui dit de quoi parle
-  le podcast.
-- Une **description** claire : les premières lignes sont les seules visibles
-  sans cliquer, elles doivent tout dire.
+Trois chemins mènent à un podcast :
+
+- **La recherche**, dans une application d'écoute ou sur un moteur de
+  recherche. L'auditeur tape un sujet, un nom d'invité, une question.
+- **La recommandation** : un proche, un média, un autre podcast, ou
+  l'algorithme de la plateforme.
+- **La rencontre** : un extrait croisé sur un réseau social, une citation
+  partagée, un article.
+
+Cette leçon s'occupe du premier chemin, et de ce qui transforme la découverte
+en écoute : une fois arrivé sur la page du podcast, l'auditeur doit comprendre
+en quelques secondes de quoi il s'agit, et avoir envie d'appuyer sur lecture.
+
+Les moteurs de recherche des applications s'appuient surtout sur le **nom du
+podcast**, le **nom de l'auteur**, la **description** et les **titres
+d'épisode**. Ce sont donc ces textes qu'on soigne en premier.
+
+## Le nom et le sous-titre
+
+Le nom d'un podcast doit être **court**, **mémorable** et **facile à
+prononcer** : on le recommande souvent à l'oral, il doit pouvoir se taper dans
+une barre de recherche après l'avoir entendu une fois.
+
+Deux écoles :
+
+- **Le nom explicite**, qui dit le sujet : on le trouve facilement, mais il
+  se démarque moins.
+- **Le nom créatif**, qui marque les esprits : il faut alors un
+  **sous-titre** qui dit de quoi parle le podcast. Seul, *Azerty* ne dit rien
+  de son sujet ; accompagné d'un sous-titre sur les cultures numériques, on
+  sait à quoi s'attendre.
+
+> **Pas de bourrage de mots-clés.** Un nom à rallonge, truffé de mots-clés
+> (« Marketing Business Entrepreneuriat Podcast »), fait fuir l'auditeur.
+> Apple demande au contraire un titre clair, concis et spécifique.
+
+## La description du podcast
+
+La description est souvent tronquée : seules les **premières lignes** sont
+visibles sans cliquer. Elles doivent répondre à trois questions :
+
+- **De quoi** parle le podcast ?
+- **Pour qui** est-il fait ?
+- **Pourquoi** l'écouter, plutôt qu'un autre ?
+
+Viennent ensuite les informations utiles : qui anime, le rythme de sortie, le
+format, la marque à l'origine du projet, le lien vers le site.
+
+- ❌ « Bienvenue sur notre podcast ! Ici, on parle de plein de sujets
+  passionnants avec des invités super intéressants. »
+- ✅ « Chaque mardi, un artisan raconte comment il a lancé son entreprise :
+  ses erreurs, ses outils, ses premiers clients. Un podcast de 20 minutes
+  pour ceux qui veulent se mettre à leur compte. »
 
 ## Des titres d'épisode explicites
 
@@ -24,31 +101,155 @@ pourrait chercher.
 - ❌ « Épisode 12 : discussion avec Camille »
 - ✅ « Quitter son CDI à 30 ans : peur, liberté et pression sociale »
 
+Quelques règles :
+
+- **Le sujet d'abord**, le nom de l'invité ensuite, sauf si l'invité est
+  connu et que c'est lui qu'on cherche.
+- **Pas de numéro en tête** : il mange les premiers caractères, les seuls
+  visibles. Les hébergeurs proposent un champ dédié au numéro d'épisode.
+- **Une promesse tenue** : un titre racoleur qui ne correspond pas au contenu
+  fait décrocher l'auditeur, et lui fait perdre confiance.
+
+## Les notes d'épisode
+
+Sous chaque épisode, les **notes d'épisode** (*show notes*) prolongent
+l'écoute. On y trouve :
+
+- un **résumé** de deux ou trois phrases, qui reprend les mots-clés du titre ;
+- l'**invité** : qui il est, où le suivre ;
+- des **horodatages** (« 04:12 - Le déclic ») : plusieurs plateformes les
+  transforment en **chapitres** cliquables ;
+- les **ressources citées** : livres, articles, films, liens ;
+- les **crédits** : réalisation, musique et licences (vues au
+  [module 3](/lecons/module-3/lecon-4/)) ;
+- le **lien unique** vers le site, et un appel à l'action.
+
+<Figure
+  src={notesEpisode}
+  alt="Notes d'un épisode d'Azerty dans l'interface d'un hébergeur : un résumé de l'épisode sur le numérique et la crise environnementale, une présentation du podcast avec un appel à laisser des étoiles et à s'abonner, le compte Instagram, l'invité Olivier Ridoux avec un lien vers ses travaux, un podcast recommandé pour aller plus loin, les crédits et une adresse de contact."
+  caption="Les notes d'un épisode d'Azerty : résumé, appel à l'action, invité, ressource pour aller plus loin, crédits et contact."
+/>
+
 ## La vignette
 
-- Elle s'affiche en **tout petit** dans les applications : un titre lisible,
-  peu d'éléments, des contrastes forts.
-- Format **carré**, en haute définition (jusqu'à 3 000 × 3 000 px).
-- Une identité visuelle **reconnaissable** d'un épisode à l'autre.
+La vignette est la première chose que voit l'auditeur, avant même le titre.
 
-## Être trouvé
+<Figure
+  src={mosaiqueVignettes}
+  alt="Mosaïque de six vignettes de podcasts : Azerty, Spoilers l'émission, on papote ?, Salut les designers, Le Collimateur et Silencio."
+  caption="Six vignettes, six identités : un nom lisible, peu d'éléments, des couleurs franches. Vignettes : Azerty, Spoilers, on papote ?, Salut les designers (LunaWeb), Le Collimateur (Binge Audio), Silencio (Bababam)."
+/>
 
-- Remplir les champs **mots-clés** et **catégories** chez l'hébergeur.
-- Publier une **transcription** : le texte est indexé par les moteurs de
-  recherche, et rend l'épisode accessible.
-- Un **site dédié** rassemble épisodes, transcriptions et liens d'écoute.
-- **Collaborer** avec d'autres podcasts : échanges d'invités, recommandations
-  croisées.
+- Elle s'affiche en **tout petit** dans les applications, parfois à la taille
+  d'un timbre : un titre lisible, peu d'éléments, des contrastes forts. On la
+  teste en la réduisant à 60 pixels de côté : si on ne lit plus rien, c'est
+  trop chargé.
+- Format **carré**, en JPEG ou PNG, entre **1 400 × 1 400** et
+  **3 000 × 3 000 px** pour Apple Podcasts.
+- Une identité visuelle **reconnaissable** d'un épisode à l'autre, et
+  cohérente avec les réseaux sociaux.
+- Un fichier **léger** : une image bien compressée s'affiche plus vite et
+  consomme moins de données, sans perte visible.
+
+On peut aussi créer une **vignette par épisode**, déclinée de la vignette
+principale, avec le visage de l'invité ou le titre de l'épisode.
+
+## Catégories, mots-clés et réglages
+
+Chez l'hébergeur, quelques champs souvent négligés :
+
+- La **catégorie** et la **sous-catégorie** : on choisit la plus précise
+  possible. Mieux vaut être visible dans une petite catégorie que noyé dans
+  une grande.
+- Les **mots-clés**, quand l'hébergeur les propose.
+- La **langue**, le nom de l'**auteur**, la mention **contenu explicite** si
+  nécessaire.
+- Le **type d'épisode** : épisode complet, bonus ou bande-annonce.
+
+## Être trouvé hors des applications
+
+### Le site dédié
+
+Les moteurs de recherche ne lisent pas l'audio, ils lisent du texte. Un
+**site dédié** au podcast, avec une page par épisode, donne prise au
+référencement : le titre, les notes d'épisode, la transcription. C'est aussi
+une adresse qui vous appartient, indépendante des plateformes.
+
+### La transcription
+
+Publier la **transcription** de chaque épisode a deux avantages :
+
+- elle est **indexée** par les moteurs de recherche : chaque phrase de
+  l'épisode devient trouvable ;
+- elle rend l'épisode **accessible** aux personnes sourdes ou malentendantes,
+  et à ceux qui préfèrent lire.
+
+Apple Podcasts génère désormais des transcriptions automatiques, en français
+depuis 2024, mais elles restent dans son application. Sur votre site, la
+transcription travaille pour vous. Les outils de transcription automatique la
+produisent en quelques minutes ; il reste à la **relire**.
+
+### YouTube
+
+Le moteur de recherche de Google affiche volontiers des vidéos YouTube. Un
+podcast présent sur YouTube, avec des titres et descriptions soignés, y gagne
+en visibilité.
+
+## La bande-annonce
+
+Avant le premier épisode, on publie une **bande-annonce** d'une à deux
+minutes : ce qu'on va entendre, qui parle, à quel rythme. Elle sert à :
+
+- tester la diffusion avant le lancement ;
+- permettre de **s'abonner** avant la sortie ;
+- donner un extrait à partager à la presse et aux partenaires.
+
+## Collaborer avec d'autres podcasts
+
+Les auditeurs de podcasts écoutent d'autres podcasts : c'est le public le plus
+facile à convaincre.
+
+- **Être invité** dans un podcast proche du vôtre, ou en inviter un.
+- **La promotion croisée** : chacun diffuse la bande-annonce de l'autre en
+  début ou en fin d'épisode.
+- **L'épisode commun**, enregistré à deux équipes ou plus.
+
+<Figure
+  src={collabBinge}
+  alt="La vignette de l'épisode « Guide de survie aux fêtes de famille », marquée « crossover », au-dessus des vignettes des trois podcasts réunis : Camille, Les Couilles sur la table et Kiffe ta race, séparées par des signes multiplier."
+  caption="En décembre 2019, trois podcasts de Binge Audio, Camille, Les Couilles sur la table et Kiffe ta race, publient un épisode commun : « Guide de survie aux fêtes de famille ». Diffusé sur les trois flux, il fait découvrir chaque podcast aux auditeurs des deux autres."
+/>
+
+On cherche des podcasts de **taille comparable**, avec un public **proche
+mais pas identique** : chacun doit y gagner.
 
 ## Le timing
 
 - La **régularité** compte plus que la fréquence : un jour et une heure fixes
-  installent un rendez-vous.
-- On publie quand l'auditeur écoute : le matin pour les trajets, par exemple.
+  installent un rendez-vous. Mieux vaut un épisode par mois tenu dans la durée
+  qu'un par semaine abandonné au bout de deux mois.
+- On publie **quand l'auditeur écoute** : la veille au soir ou tôt le matin
+  pour les trajets, par exemple.
 - On peut lancer un podcast avec **plusieurs épisodes d'un coup**, pour
-  donner de quoi écouter dès le départ.
+  donner de quoi écouter dès le départ, et montrer que le podcast a de la
+  matière.
+- Le format en **saisons** permet de souffler entre deux séries d'épisodes,
+  et offre à chaque reprise une nouvelle occasion de communiquer.
 
 ## L'appel à l'action
 
-En fin d'épisode, on dit à l'auditeur quoi faire : s'abonner, laisser une
-note, partager l'épisode. Une seule demande à la fois, formulée simplement.
+En fin d'épisode, on dit à l'auditeur quoi faire :
+
+- **s'abonner**, pour ne pas manquer le prochain épisode ;
+- **laisser une note** ou un avis, qui rassure les nouveaux venus ;
+- **partager** l'épisode à quelqu'un que ça pourrait intéresser ;
+- **réagir** : répondre à une question, proposer un sujet.
+
+**Une seule demande à la fois**, formulée simplement et avec sincérité. On
+peut varier la demande d'un épisode à l'autre, et la répéter par écrit dans
+les notes d'épisode.
+
+- ❌ « N'hésitez pas à liker, commenter, partager, vous abonner, mettre cinq
+  étoiles et nous suivre sur Instagram ! »
+- ✅ « Si vous connaissez quelqu'un qui hésite à se lancer, envoyez-lui cet
+  épisode. C'est comme ça que le podcast grandit. »

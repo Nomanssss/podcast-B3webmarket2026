@@ -1,36 +1,83 @@
-## Que publier ?
+<!-- _class: columns-2 -->
 
-- Une **publication spéciale** à chaque sortie d’épisode
+## Compte dédié ou compte de la marque ?
 
-- Une **citation** d’invité
+### Le compte de la marque
 
-- Des **photos** avant, pendant ou après l’enregistrement
+Une communauté déjà là. Le bon choix si le public du podcast est celui de la marque.
 
-- Des **ressources** qui complètent l’épisode
+### Un compte dédié
 
-- De la **vidéo**, si elle est disponible
+Une identité propre, un public qui ne suit pas la marque. Mais on part de zéro.
 
 ---
 
-<!-- _class: columns-4 -->
+<!-- _class: image-right -->
+<!-- _backgroundImage: url('../../../assets/diffusion-reseaux-telephone.jpg') -->
 
-## Quelques exemples
+## Créer les comptes
 
-### Vidéo d’interview
+- **Un ou deux réseaux**, vraiment animés
 
-Azerty, Instagram
+- **Réserver le nom** partout
 
-### Réaction à l’actu
+- Un **compte pro**, pour les statistiques
 
-Binge Audio, Instagram
+- Une **bio** en une phrase, avec le **lien unique**
 
-### Carrousel de citations
+- Une **publication épinglée** : la bande-annonce
 
-Agence LunaWeb, LinkedIn
+---
 
-### Extrait audio
+<!-- _class: image-left -->
+<!-- _backgroundImage: url('../../../assets/instagram-encore-heureux.jpg') -->
 
-Spoilers, Instagram
+## Que publier ?
+
+- Une **publication spéciale** à chaque sortie
+
+- Une **citation** d’invité
+
+- Des **photos** des coulisses
+
+- Des **ressources** complémentaires
+
+- De la **vidéo**, si elle existe
+
+- Des **réactions à l’actualité**
+
+---
+
+## Avant, pendant, après la sortie
+
+| Moment | Publication |
+| --- | --- |
+| Quelques jours avant | Le sujet, l’invité, les coulisses |
+| Le jour J | Vignette de l’épisode, accroche, lien |
+| Les jours suivants | Extrait vidéo, citation, carrousel, ressources |
+| Des semaines plus tard | L’épisode ressort avec l’actualité |
+
+---
+
+<!-- _class: image-full -->
+
+![bg contain brightness:1](../../../assets/exemples-publications.jpg)
+
+---
+
+## Un épisode, dix publications
+
+- La **publication de sortie**
+
+- **Trois extraits** vidéo verticaux
+
+- Un **carrousel** de citations ou d’idées clés
+
+- Une photo des **coulisses**, les **ressources** citées
+
+- Un **audiogramme**, une **newsletter**, un **article** tiré de la transcription
+
+- Les moments forts se repèrent **dès le dérushage**
 
 ---
 
@@ -40,16 +87,27 @@ Spoilers, Instagram
 | --- | --- |
 | Instagram, TikTok, Shorts | Vertical 9:16, moins d’une minute |
 | Instagram (fil) | Carré 1:1, portrait 4:5, carrousel |
-| LinkedIn | Carrousel, citation, texte |
+| LinkedIn | Carrousel, citation, texte, vidéo sous-titrée |
 | YouTube | Épisode complet, vidéo ou image fixe |
+| Bluesky, Threads, Mastodon | Texte court, citation, lien |
+
+---
+
+<!-- _class: statement -->
+
+> La newsletter ne dépend d’aucun algorithme
 
 ---
 
 ## Les règles d’un bon extrait
 
-- **Accrocher en 3 secondes**
+- **Accrocher en 3 secondes** : la phrase la plus forte d’abord
+
+- **Compréhensible seul** : pas de blague interne, le contexte en une ligne
 
 - **Sous-titrer** : la plupart des vidéos sont vues sans le son
+
+- **Nommer l’invité** à l’écran
 
 - Sans vidéo : un **audiogramme**
 
@@ -57,6 +115,62 @@ Spoilers, Instagram
 
 ---
 
+<!-- _class: columns-3 -->
+
+## Les outils
+
+### Visuels
+
+Canva, Adobe Express : visuels, carrousels, gabarits.
+
+### Vidéo
+
+Premiere Pro, CapCut : extraits verticaux, sous-titres automatiques à relire.
+
+### Programmation
+
+Outils des réseaux ou de l’hébergeur, pour planifier.
+
+---
+
 <!-- _class: statement -->
 
 > L’auditeur doit reconnaître le podcast avant même de lire son nom
+
+---
+
+<!-- _class: columns-2 -->
+
+## L’IA pour gagner du temps
+
+### Ce qu’elle peut faire
+
+Transcrire, proposer titres, résumés, notes d’épisode et chapitres, repérer des moments forts.
+
+### Les règles
+
+**Tout relire et vérifier**. Garder sa voix. Être transparent. Jamais de voix clonée sans accord. Attention aux données.
+
+---
+
+## Exemple : Adobe Podcast
+
+- **Enhance Speech** retire le **bruit de fond** et l’**écho**
+
+- On dépose le fichier dans le navigateur, on récupère une voix **nette**
+
+- Gratuit, avec une **limite par jour**
+
+- Toujours **comparer** à l’original : gare à la voix métallique
+
+- L’avant / après est à écouter **sur la page de la leçon**
+
+---
+
+## Publier avec sobriété
+
+- **Moins, mais mieux** : un extrait bien choisi vaut mieux que cinq moyens
+
+- La **vidéo quand elle apporte quelque chose** : un visage, une émotion
+
+- Des fichiers **compressés**, à la bonne taille

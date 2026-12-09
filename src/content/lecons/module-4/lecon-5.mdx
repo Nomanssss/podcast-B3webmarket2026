@@ -1,0 +1,215 @@
+---
+title: "Mesurer et analyser son audience"
+module: "Module 4 - Diffuser et promouvoir son podcast"
+moduleOrder: 4
+order: 5
+description: "Téléchargements, écoutes, rétention, engagement : ce que mesurent vraiment les chiffres d'un podcast, où les trouver, comment les lire, et comment s'en servir pour ajuster sa stratégie."
+sources:
+  - title: "Podcast Measurement Technical Guidelines"
+    author: "IAB Tech Lab"
+    url: "https://iabtechlab.com/standards/podcast-measurement-guidelines/"
+  - title: "Listener analytics"
+    author: "Apple Podcasts"
+    url: "https://podcasters.apple.com/support/5392-listener-analytics"
+  - title: "iOS 17 automatic download improvements"
+    author: "Apple Podcasts"
+    url: "https://podcasters.apple.com/5349-ios-17-automatic-download-improvements"
+  - title: "The iOS 17 changes in Apple Podcasts"
+    author: "Podnews"
+    url: "https://podnews.net/article/ios-17-apple-podcasts-timeline"
+  - title: "How we count plays, starts, and streams"
+    author: "Spotify for Creators"
+    url: "https://support.spotify.com/fr/creators/article/how-we-count-plays/"
+  - title: "Rapport sur les performances de la Search Console"
+    author: "Google"
+    url: "https://support.google.com/webmasters/answer/7576553?hl=fr"
+  - title: "Mesurer les moments clés pour la fidélisation de l'audience"
+    author: "Aide YouTube"
+    url: "https://support.google.com/youtube/answer/9314415?hl=fr"
+  - title: "Audience retention"
+    author: "Spotify for Creators"
+    url: "https://support.spotify.com/fr/creators/article/audience-retention/"
+  - title: "Classements podcasts"
+    author: "ACPM"
+    url: "https://www.acpm.fr/Les-chiffres/Frequentation-Podcasts/Classements-Podcasts"
+  - title: "Solutions pour les cookies de mesure d'audience"
+    author: "CNIL"
+    url: "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience"
+---
+
+import Figure from '@components/Figure.astro';
+import statistiques from '@assets/diffusion-statistiques.jpg';
+import courbeRetention from '@assets/courbe-retention.jpg';
+
+*Sans chiffres, impossible de savoir ce qui marche, ni de convaincre une marque
+de continuer. Encore faut-il savoir ce qu'ils mesurent vraiment.*
+
+## Pourquoi mesurer
+
+- **Savoir ce qui fonctionne** : quels sujets, quels invités, quelles
+  publications font venir des auditeurs.
+- **Ajuster** : la durée, le jour de sortie, les réseaux, les formats.
+- **Rendre des comptes** : une marque qui finance un podcast veut savoir ce
+  qu'il lui rapporte. C'est la quatrième étape de sa démarche, **prouver**,
+  vue à la [première leçon](/lecons/module-4/lecon-1/).
+
+## Une mesure imparfaite
+
+Contrairement à la télévision ou à la radio, le podcast n'a pas **une**
+mesure qui ferait référence pour tous. Chaque source compte à sa manière, et
+aucune ne voit tout :
+
+- l'**hébergeur** voit les fichiers téléchargés depuis toutes les
+  plateformes, mais ne sait pas s'ils ont été écoutés ;
+- chaque **plateforme d'écoute** sait précisément comment on écoute chez
+  elle, mais seulement chez elle.
+
+Il faut donc **croiser les sources**, et comparer ce qui est comparable.
+
+### Les téléchargements, chez l'hébergeur
+
+C'est le chiffre le plus courant. Un téléchargement est compté chaque fois
+qu'un appareil demande le fichier audio d'un épisode, pour l'écouter tout de
+suite ou plus tard.
+
+Pour que ces chiffres soient fiables et comparables, les hébergeurs suivent
+des règles communes, définies par l'**IAB** : on écarte les robots, on ne
+compte pas deux fois le même appareil dans la même journée, et on ignore les
+demandes trop courtes pour correspondre à une écoute. En France, l'**ACPM**
+certifie les chiffres de nombreux hébergeurs et publie un [classement
+mensuel des podcasts](https://www.acpm.fr/Les-chiffres/Frequentation-Podcasts/Classements-Podcasts).
+
+> **Un téléchargement n'est pas une écoute.** Un épisode téléchargé
+> automatiquement peut ne jamais être lancé. En 2023, Apple a d'ailleurs
+> limité les téléchargements automatiques pour les abonnés inactifs : de
+> nombreux podcasts ont vu leurs chiffres baisser, sans perdre un seul
+> véritable auditeur.
+
+### Les écoutes, sur les plateformes
+
+Les plateformes proposent leurs propres statistiques, plus fines, à
+condition d'avoir revendiqué son podcast sur leur espace dédié :
+
+| Outil | Ce qu'on y trouve |
+| --- | --- |
+| **Apple Podcasts Connect** | Auditeurs, écoutes, temps d'écoute, taux d'écoute moyen, abonnés |
+| **Spotify for Creators** | Lectures, auditeurs, abonnés, âge, genre, pays, rétention |
+| **YouTube Studio** | Vues, durée moyenne de visionnage, rétention, sources de trafic |
+| **L'hébergeur** | Téléchargements toutes plateformes, applications, appareils, pays |
+
+## Les indicateurs qui comptent
+
+On ne suit pas tout. Quelques indicateurs, choisis selon ses objectifs :
+
+| Ce qu'on veut savoir | L'indicateur |
+| --- | --- |
+| **Combien** de personnes je touche | Téléchargements et auditeurs, par épisode |
+| **Si** elles reviennent | Abonnés, et leur évolution |
+| **Si** l'épisode leur plaît | Taux d'écoute complète, courbe de rétention |
+| **Comment** elles me trouvent | Sources de trafic, applications utilisées |
+| **Qui** elles sont | Âge, genre, pays (selon les plateformes) |
+| **Si** l'épisode dure | Écoutes semaines et mois après la sortie |
+
+## Lire une courbe de rétention
+
+La **courbe de rétention**, proposée par Spotify, Apple et YouTube, montre la
+part des auditeurs encore présents à chaque minute de l'épisode. C'est
+l'indicateur le plus riche pour améliorer le podcast lui-même :
+
+- **une forte chute dans les premières minutes** : l'introduction est trop
+  longue, ou l'accroche ne tient pas sa promesse ;
+- **une chute brutale en cours d'épisode** : un passage qui ennuie, une
+  publicité mal placée, un changement de sujet ;
+- **une courbe qui remonte** : un passage que les auditeurs réécoutent, ou
+  vers lequel ils sautent. Un bon candidat pour un extrait ;
+- **une pente douce et régulière** : c'est normal, tout le monde n'écoute pas
+  jusqu'au bout.
+
+<Figure
+  src={courbeRetention}
+  alt="Courbe de rétention fictive d'un épisode de 40 minutes. Elle part de 100 %, chute vite à environ 72 % dans les deux premières minutes (repère 1, intro trop longue ou accroche ratée), descend doucement jusqu'à 62 % vers la 19e minute, puis tombe brutalement à 50 % (repère 2, passage qui ennuie ou publicité). Vers la 28e minute, elle remonte légèrement (repère 3, passage réécouté, bon extrait), puis continue de descendre en pente douce jusqu'à environ 39 % à la fin (repère 4, normal)."
+  caption="Une courbe de rétention fictive, avec les quatre cas à repérer. Dans Spotify, Apple Podcasts ou YouTube Studio, la courbe a la même forme : le pourcentage d'auditeurs encore présents, minute par minute."
+/>
+
+On compare les courbes de plusieurs épisodes : ce sont les écarts qui
+apprennent quelque chose.
+
+## Mesurer les réseaux sociaux
+
+Côté réseaux, les statistiques des comptes professionnels donnent :
+
+- la **portée** ou les **impressions** : combien de personnes ont vu la
+  publication ;
+- l'**engagement** : les réactions, commentaires, partages et
+  enregistrements, rapportés à la portée. Les **partages** et
+  **enregistrements** sont les signaux les plus forts ;
+- les **clics** vers le lien d'écoute : c'est le chiffre qui relie vraiment
+  les réseaux au podcast.
+
+Pour savoir d'où viennent les auditeurs, on utilise des **liens traçables** :
+un lien différent par réseau ou par campagne. Les smartlinks des hébergeurs
+indiquent combien de clics chaque source a générés.
+
+> **Attention aux chiffres flatteurs.** Un nombre d'abonnés ou de « j'aime »
+> fait plaisir, mais ne dit pas si quelqu'un a écouté. Un indicateur utile
+> est un indicateur qui aide à décider quelque chose.
+
+## Mesurer le site
+
+Le site dédié a ses propres statistiques : visites, pages les plus lues,
+provenance des visiteurs. La **Google Search Console** montre en plus comment
+il apparaît dans les résultats de recherche : sur quels mots, combien de fois,
+avec combien de clics.
+
+<Figure
+  src={statistiques}
+  alt="Tableau de bord de la Google Search Console sur six mois : 223 clics, 17 600 impressions, un taux de clic de 1,3 % et une position moyenne de 25,2, avec les courbes des clics et des impressions au fil des jours."
+  caption="La Google Search Console : combien de fois le site apparaît dans les résultats de recherche, et combien de clics il reçoit."
+/>
+
+Pour les visites, un outil de mesure comme **Matomo**, configuré selon les
+recommandations de la **CNIL**, respecte la vie privée des visiteurs et
+dispense du bandeau de consentement.
+
+## Ce que la marque veut savoir
+
+Pour une marque, les écoutes ne sont qu'un moyen. Selon les objectifs fixés,
+on regarde aussi :
+
+- la **notoriété** et l'**image** : un questionnaire aux auditeurs, une étude
+  avant et après ;
+- le **trafic** vers le site de la marque, grâce aux liens traçables des
+  notes d'épisode ;
+- les **contacts** ou les **ventes** générés, avec un code promo ou une page
+  dédiés au podcast ;
+- le **recrutement**, pour un podcast marque employeur : des candidats qui
+  citent le podcast ;
+- les **retours qualitatifs** : messages d'auditeurs, commentaires, clients
+  qui en parlent spontanément. Ils ne se comptent pas, mais ils comptent.
+
+## Analyser et ajuster
+
+### Un rythme d'analyse
+
+- **Chaque épisode**, une semaine puis un mois après sa sortie : on compare
+  avec les épisodes précédents au même âge.
+- **Chaque mois** : l'évolution des abonnés, les publications qui ont le
+  mieux fonctionné.
+- **Chaque saison** : un bilan complet, qui confronte les résultats aux
+  objectifs de départ.
+
+Un **tableau de bord** simple, un tableur avec une ligne par épisode et une
+colonne par indicateur, suffit largement.
+
+### Des chiffres aux décisions
+
+| Je constate | J'essaie |
+| --- | --- |
+| Beaucoup d'auditeurs décrochent dans les deux premières minutes | Raccourcir l'introduction, commencer par l'accroche |
+| Certains sujets font deux fois plus d'écoutes | En faire davantage, en tirer une série |
+| Les extraits vidéo ont beaucoup de vues, mais peu de clics | Mieux dire où écouter, tester une autre accroche |
+| Un réseau ne rapporte presque rien | Le mettre en pause, concentrer l'effort ailleurs |
+| Les écoutes chutent le week-end | Ajuster le jour de sortie |
+
+On ne change **qu'une chose à la fois**, sur plusieurs épisodes : sinon,
+impossible de savoir ce qui a fait la différence.

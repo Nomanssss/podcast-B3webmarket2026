@@ -3,56 +3,188 @@ title: "Analyser une stratégie de diffusion"
 module: "Module 4 - Diffuser et promouvoir son podcast"
 moduleOrder: 4
 order: 1
-description: "Connaître son auditeur, être présent partout où il écoute, et éviter les erreurs classiques des marques qui se lancent."
+description: "Connaître son auditeur, être présent partout où il écoute avec un seul lien à partager, savoir lire la stratégie d'un autre podcast, et éviter les erreurs classiques des marques qui se lancent."
 sources:
+  - title: "Déployer une stratégie de diffusion, optimiser sa visibilité"
+    author: "Alexandre Allain, support de cours, MyDigitalSchool, 2026"
+  - title: "A Podcaster's Guide to RSS"
+    author: "Apple"
+    url: "https://help.apple.com/itc/podcasts_connect/en.lproj/itcb54353390.html"
+  - title: "YouTube is the Preferred Podcast Listening Service"
+    author: "Edison Research, 2024"
+    url: "https://edisonresearch.com/youtube-is-the-preferred-podcast-listening-service"
+  - title: "What's a Smartlink and how to use it?"
+    author: "Ausha"
+    url: "https://help.ausha.co/en/articles/6904231-what-s-a-smartlink-and-how-to-use-it"
   - title: "Réussir sa stratégie de podcasting : conseils clés pour les marques et erreurs à éviter"
     author: "Blog du Modérateur"
     url: "https://www.blogdumoderateur.com/reussir-strategie-podcasting-conseils-marques-erreurs-eviter/"
+  - title: "L'art du podcast"
+    author: "Noémie Gmür, Éditions Eyrolles, 2021"
 ---
+
+import Figure from '@components/Figure.astro';
+import siteAzerty from '@assets/diffusion-site-azerty.jpg';
+import smartlinkSpoilers from '@assets/diffusion-smartlink-spoilers.jpg';
 
 *Un podcast réussi qui n'est pas écouté reste un fichier sur un disque dur.
 La diffusion se pense dès le départ, pas une fois l'épisode terminé.*
 
+## Pourquoi la diffusion se pense tôt
+
+Il se publie des milliers de nouveaux épisodes chaque jour. Contrairement à la
+radio, personne ne tombe sur un podcast par hasard en tournant un bouton :
+l'auditeur doit **chercher**, **se voir recommander** ou **tomber sur un
+extrait**, puis faire l'effort de s'abonner.
+
+C'est pourquoi la diffusion influence des choix faits bien avant
+l'enregistrement : le **titre** du podcast (est-il cherchable ?), sa
+**durée** (tient-elle dans un trajet ?), son **format** (y aura-t-il de la
+vidéo à découper ?), ses **invités** (ont-ils une communauté qui relaiera ?).
+
 ## À qui s'adresse mon podcast ?
 
-Tout part de l'auditeur. Avant de choisir un réseau ou un jour de sortie, on
-répond à ces questions :
+Tout part de l'auditeur. On reprend le portrait construit avec la [ligne
+éditoriale](/lecons/module-2/lecon-2/), et on le complète sous l'angle de la
+diffusion. Avant de choisir un réseau ou un jour de sortie, on répond à ces
+questions :
 
-- Qui est l'auditeur à qui je veux m'adresser ?
-- Quelles motivations le poussent à écouter mon podcast ?
-- Quels sont ses freins ?
-- Quels autres contenus consomme-t-il ?
-- À quoi ressemble sa journée type ?
-- Quels canaux de communication utilise-t-il ?
+- **Qui** est l'auditeur à qui je veux m'adresser ?
+- Quelles **motivations** le poussent à écouter mon podcast ? Apprendre, se
+  divertir, se sentir moins seul, suivre une personnalité…
+- Quels sont ses **freins** ? Le manque de temps, la durée des épisodes, la
+  méconnaissance du format, la peur d'un contenu publicitaire…
+- Quels **autres contenus** consomme-t-il ? Quels podcasts, quelles chaînes
+  YouTube, quels comptes, quels médias ?
+- À quoi ressemble sa **journée type** ? Quand a-t-il les mains et les yeux
+  occupés, mais les oreilles libres ?
+- Quels **canaux** utilise-t-il, et pour quoi faire ? On ne s'informe pas sur
+  LinkedIn comme on se détend sur TikTok.
+
+Les réponses dictent tout le reste : la plateforme d'écoute qu'il utilise, le
+réseau où il découvre de nouveaux contenus, le moment où il est disponible.
+
+> **Un exemple.** Une marque d'outillage vise des artisans de 30 à 50 ans. Ils
+> écoutent en voiture, entre deux chantiers, plutôt sur Spotify ou YouTube.
+> Ils suivent des comptes de bricolage sur Instagram et Facebook, très peu
+> LinkedIn. Des épisodes de 15 à 20 minutes, une sortie tôt le matin, des
+> extraits vidéo verticaux : la stratégie découle du portrait.
 
 ## La base : être sur toutes les plateformes d'écoute
 
-- On ne perd **aucun auditeur potentiel** : chacun écoute là où il en a
-  l'habitude.
-- Les **hébergeurs** simplifient cette multidiffusion : on publie une fois,
-  l'épisode part vers Apple Podcasts, Spotify, Deezer, YouTube…
-- On partage **un seul lien** d'écoute, qui renvoie vers toutes les
-  plateformes. Un site dédié au podcast joue très bien ce rôle.
+### Pourquoi partout ?
+
+Chaque auditeur écoute là où il en a l'habitude : Apple Podcasts sur iPhone,
+Spotify parce qu'il y écoute déjà sa musique, YouTube parce qu'il y regarde
+déjà tout le reste, Deezer, Amazon Music, ou une application indépendante
+comme Podcast Addict ou Pocket Casts. Lui demander de changer d'application
+pour vous écouter, c'est le perdre. **Être absent d'une plateforme, c'est
+renoncer à ses auditeurs.**
+
+### Comment : le flux RSS
+
+Pas besoin de publier dix fois. L'**hébergeur** (Ausha, Acast, Audiomeans…,
+vus au [module 1](/lecons/module-1/lecon-2/)) stocke les fichiers audio et
+produit un **flux RSS** : une sorte de catalogue, mis à jour à chaque
+nouvel épisode, qui contient les titres, descriptions, vignettes et liens vers
+les fichiers.
+
+On inscrit ce flux **une seule fois** sur chaque plateforme (Apple Podcasts
+Connect, Spotify for Creators, Deezer, Amazon Music…). Ensuite, chaque nouvel
+épisode publié chez l'hébergeur y apparaît automatiquement. La plupart des
+hébergeurs proposent d'ailleurs de faire ces inscriptions pour vous, et
+savent aussi envoyer les épisodes vers YouTube.
+
+> **YouTube, un cas à part.** Aux États-Unis comme au Royaume-Uni, c'est même
+> devenu la première plateforme d'écoute de podcasts, en particulier chez les
+> plus jeunes. On peut y publier
+> l'audio seul avec une image fixe, mais la plateforme privilégie la vidéo : si
+> votre format s'y prête, filmer l'enregistrement ouvre aussi la porte aux
+> extraits pour les réseaux.
+
+### Un seul lien d'écoute
+
+Pour communiquer, on ne colle pas cinq liens différents. On partage **un seul
+lien**, qui renvoie vers toutes les plateformes, et que chacun ouvre dans son
+application.
+
+- Le **smartlink** : une page générée par l'hébergeur, qui liste les
+  plateformes d'écoute et les réseaux du podcast. Rapide à mettre en place.
+- Le **site dédié** : plus de travail, mais il vous appartient. Il rassemble
+  les épisodes, leurs descriptions, leurs transcriptions et les liens
+  d'écoute, et il est trouvé par les moteurs de recherche (on y revient à la
+  [leçon suivante](/lecons/module-4/lecon-2/)).
+
+<Figure
+  src={smartlinkSpoilers}
+  alt="Page de liens du podcast Spoilers : la vignette, le titre « SPOILERS l'émission », un court texte de présentation, puis une rangée d'icônes vers le site, la newsletter, le flux RSS, Apple Podcasts, Spotify, Deezer, YouTube, et les réseaux X, Facebook et Instagram."
+  caption="Un smartlink : la page de liens du podcast Spoilers, qui renvoie vers toutes les plateformes d'écoute et tous les réseaux du podcast."
+/>
+
+<Figure
+  src={siteAzerty}
+  alt="Page du podcast Azerty sur son site : la présentation du podcast, un lecteur pour la bande-annonce, trois boutons « Écoutez sur Apple Podcasts, Spotify, YouTube », puis la liste des épisodes récents avec leur description."
+  caption="Un site dédié : la page du podcast Azerty propose la bande-annonce, les liens d'écoute et tous les épisodes."
+/>
+
+C'est ce lien unique qui figure dans la bio des réseaux, la signature mail, le
+dossier de presse et les publications.
+
+## Lire la stratégie d'un autre podcast
+
+Pour construire sa propre stratégie, on commence par observer celle des
+autres, en particulier les podcasts qui visent le même public. Pour chaque
+podcast observé, on regarde :
+
+| Ce qu'on observe | Les questions à se poser |
+| --- | --- |
+| **Les plateformes** | Est-il partout ? Est-il sur YouTube, en vidéo ou en image fixe ? |
+| **Les réseaux** | Lesquels ? Sont-ils tous animés, ou certains sont-ils à l'abandon ? |
+| **Le rythme** | Combien de publications par épisode ? Avant, pendant, après la sortie ? |
+| **Les formats** | Extraits vidéo, citations, carrousels, coulisses, réaction à l'actualité ? |
+| **L'identité** | Reconnaît-on le podcast avant de lire son nom ? |
+| **Le ton** | Est-il le même que dans le podcast ? |
+| **L'interaction** | Le podcast répond-il aux commentaires ? Pose-t-il des questions ? |
+| **Le renvoi vers l'écoute** | Chaque publication dit-elle où écouter l'épisode ? |
+| **Les relais** | Invités, partenaires, médias, autres podcasts : qui en parle ? |
+
+Ce travail fait ressortir les **bonnes pratiques à reprendre**, mais aussi les
+**espaces libres** : un réseau que personne n'occupe sur votre sujet, un
+format que personne ne propose.
 
 ## La démarche d'une marque
 
+Une marque qui se lance dans le podcast suit généralement quatre étapes :
+
 1. **Explorer** : définir les audiences visées et le message à faire passer.
+   Qui veut-on toucher, et que doivent-ils retenir de la marque ?
 2. **Planifier** : repérer les podcasts et les formats qui touchent déjà
-   cette audience.
-3. **Activer** : produire, ou collaborer avec des podcasteurs, puis
-   amplifier sur les réseaux.
-4. **Prouver** : mesurer l'impact auprès de l'audience visée.
+   cette audience. Faut-il créer son propre podcast, ou être présent dans
+   ceux qui existent ?
+3. **Activer** : produire son podcast, ou collaborer avec des podcasteurs
+   (parrainage, épisode spécial, invité), puis amplifier sur ses propres
+   canaux : réseaux, newsletter, site, boutiques, salariés.
+4. **Prouver** : mesurer l'impact auprès de l'audience visée. Pas seulement
+   les écoutes : la notoriété, l'image, le trafic, les contacts générés.
+
+Une marque dispose d'un atout que n'a pas un podcasteur indépendant : ses
+**canaux existants**. Sa newsletter, ses clients, ses salariés, ses points de
+vente sont autant de relais gratuits pour faire connaître le podcast.
 
 ## Les erreurs à éviter
 
-- **Se lancer sans analyse** de l'audience.
-- **Le discours trop commercial** : l'auditeur décroche dès qu'il entend une
-  publicité.
-- **Le manque de sincérité** : le podcast repose sur la confiance.
-- **Ne rien mesurer** : sans chiffres, impossible de savoir ce qui marche.
-
-## Exercice
-
-Choisissez un podcast de marque écouté au module 2. Retrouvez où il est
-diffusé, comment il est relayé sur les réseaux, et à quel rythme. Qu'est-ce
-qui fonctionne ? Que changeriez-vous ?
+- **Se lancer sans analyse** de l'audience : on produit le podcast qu'on
+  aimerait entendre, pas celui que l'auditeur cherche.
+- **Le discours trop commercial** : l'auditeur décroche dès qu'il a
+  l'impression d'écouter une publicité. Le podcast de marque apporte de la
+  valeur à l'auditeur, la marque en profite par ricochet.
+- **Le manque de sincérité** : le podcast est un média intime, qui repose sur
+  la confiance. Une voix qui récite un discours se repère immédiatement.
+- **Publier et attendre** : sans promotion, un nouveau podcast ne trouve pas
+  son public tout seul.
+- **S'éparpiller** : ouvrir cinq comptes et n'en animer aucun. Mieux vaut deux
+  réseaux bien tenus.
+- **Abandonner trop tôt** : un podcast s'installe sur plusieurs mois. Les
+  premiers épisodes servent aussi à trouver son ton.
+- **Ne rien mesurer** : sans chiffres, impossible de savoir ce qui marche, ni
+  de convaincre en interne de continuer.
